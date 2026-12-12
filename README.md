@@ -61,6 +61,11 @@ git pull                        # 拉取最新改动
 git switch -c feature/xxx       # 新建并切换分支
 ```
 
+## 更新记录
+
+- **2026-12-12** 仓库初始化：README、`hello.py`、`.gitignore`、MIT LICENSE
+- **2026-12-12** 第一次 `push` 成功，补上本节
+
 ## License
 
 [MIT](LICENSE)
